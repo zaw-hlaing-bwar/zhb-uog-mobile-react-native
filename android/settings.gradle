@@ -1,0 +1,9 @@
+pluginManagement { includeBuild("../node_modules/@react-native/gradle-plugin") }
+plugins { id("com.facebook.react.settings") }
+// Call autolinking with the full `npx` path to avoid PATH issues when Gradle spawns the process.
+extensions.configure(com.facebook.react.ReactSettingsExtension){ ex ->
+	ex.autolinkLibrariesFromCommand(["/Users/zawhlaingbwar/.nvm/versions/node/v20.17.0/bin/npx", "@react-native-community/cli", "config"])
+}
+rootProject.name = 'mhikereactnative'
+include ':app'
+includeBuild('../node_modules/@react-native/gradle-plugin')
